@@ -1,58 +1,52 @@
-# Hey there! 👋 I'm Matheus  
-**`Software Development`** **`English/Portuguese`** **`Python`** **`C#`** **`JavaScript`**
+# Hi there! I'm Matheus Luz Rodrigues
 
-### 🚀 Back-End Developer Júnior | Musician | Fluent in English  
+**Junior Back-End Developer | QA | Cloud Learner**
+Curitiba, PR, Brazil | English (Advanced) and Portuguese (Native)
 
----
+I'm a Software Development student at BYU-Pathway Worldwide and a Cloud Computing Fundamentals student at Escola da Nuvem, looking for my first opportunity as a Junior Back-End Developer, QA Analyst, or Technical Support Specialist.
 
-## 👨‍💻 About Me
+## About Me
+- Software Development student at BYU-Pathway Worldwide (2025-2028)
+- Cloud Computing Fundamentals student at Escola da Nuvem (2026-2027), preparing for the AZ-900 certification
+- Focused on back-end, databases, and software testing
+- Advanced English, with hands-on experience supporting Wise customers in English at Foundever
+- Background in electronics, customer support, leadership, and teamwork
 
-- 🎓 Estudante de Desenvolvimento de Software na **BYU-Pathway Worldwide** e de Fundamentos de Computação em Nuvem na **Escola da Nuvem**  
-- 💻 Back-end Júnior / QA em formação: **Python, C#, SQL (MySQL), MySQL Workbench, Git/GitHub, HTML, CSS e JavaScript**, com foco em testes de software  
-- ☁️ Cloud: **AWS, Linux e Docker**, se preparando para a certificação **AZ-900**  
-- 🌎 Inglês avançado e português fluente, com experiência atendendo clientes da **Wise** em inglês na **Foundever**  
-- 🚀 Buscando a primeira oportunidade como **Desenvolvedor Back-end Júnior**, **Analista de Testes (QA)** ou **Suporte Técnico**, presencial, híbrido ou remoto, em Curitiba e outras cidades  
-- 📚 Aprendiz contínuo, apaixonado por tecnologia e resolução de problemas  
+## What I'm Looking For
+Junior Back-End Developer, QA / Test Analyst, or Technical Support roles - on-site, hybrid, or remote, in Curitiba and other cities.
 
----
+## Tech Stack
+**Languages:** Python, C#, JavaScript, SQL, HTML, CSS
+**Databases:** MySQL, MySQL Workbench
+**Testing and Quality:** Software Testing (QA)
+**Cloud and Tools:** AWS, Linux, Docker, Git, GitHub, VS Code
 
-## 🛠️ Tech Stack
+## Experience
+**Bilingual Support Agent - Foundever | Jul 2025 - Sep 2026 | Curitiba, Brazil**
+- Supported Wise customers in English across multiple channels
+- Diagnosed issues, documented solutions, and worked under pressure while maintaining performance metrics for response time and satisfaction
 
-- **Linguagens:** Python, C#, JavaScript, SQL, HTML, CSS
-- **Banco de dados:** MySQL, MySQL Workbench
-- **Testes e qualidade:** Testes de software (QA)
-- **Cloud e ferramentas:** AWS, Linux, Docker, Git, GitHub
+**Apprentice - Grupo OVD | Apr 2022 - Nov 2022 | Curitiba, Brazil**
+- Provided technical support in warranty processes, assisted customers, and updated maintenance records
 
-<table align="center">
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" /></td>
-    <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" /></td>
-</table>
+## Education
+- BYU-Pathway Worldwide - BSc, Software Development (Oct 2025 - Oct 2028)
+- Escola da Nuvem - Cloud Computing Fundamentals (Nov 2026 - May 2027)
+- Instituto Federal do Parana (IFPR) - Electronics Technician
 
----
+## Certifications
+- Rock Your LinkedIn Profile - LinkedIn (Oct 2026)
+- Data Structures and Algorithms - DIO (Apr 2021)
 
-## 📫 Let's Connect
+## Languages
+- Portuguese - Native
+- English - Advanced
+- Spanish - Intermediate
+- French - Basic
 
-<p align="left">
-  <a href="mailto:rod.luzmatheus@gmail.com">
-    <img alt="rod.luzmatheus@gmail.com" title="Send me an email" src="https://custom-icon-badges.demolab.com/badge/-Email-red?style=for-the-badge&logo=mention&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/matheusluzrodrigues/" target="_blank">
-    <img alt="LinkedIn" title="Connect on LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
- <a href="https://www.instagram.com/matheus_luzro/" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-    <a>
-        <img src="https://custom-icon-badges.demolab.com/badge/Curtiba-BRA-purple?style=for-the-badge&logo=location&logoColor=white" />
-    </a>
-</p>
+## Let's Connect
+- [LinkedIn](https://www.linkedin.com/in/matheusluzrodrigues/)
+- [Email](mailto:rod.luzmatheus@gmail.com)
+- [Instagram](https://www.instagram.com/matheus_luzro/)
 
----
-
-⭐ *“Building solutions, learning every day, and turning ideas into reality.”*
+*Building solutions, learning every day, and turning ideas into reality.*
