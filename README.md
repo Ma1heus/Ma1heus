@@ -1,21 +1,27 @@
 # Hey there! 👋 I'm Matheus  
 **`Software Development`** **`English/Portuguese`** **`Python`** **`C#`** **`JavaScript`**
 
-### 🚀 Front-End Developer | Musician | Fluent in English  
+### 🚀 Back-End Developer Júnior | Musician | Fluent in English  
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently a **BYU-Pathway Worldwide** student  
-- 🌎 Fluent in **English & Portuguese**  
-- 💻 Skilled in **HTML, CSS, JavaScript, C#, and Python**  
-- 🚀 Open to **freelance projects & collaborations**  
-- 📚 A lifelong learner passionate about technology and problem-solving  
+- 🎓 Estudante de Desenvolvimento de Software na **BYU-Pathway Worldwide** e de Fundamentos de Computação em Nuvem na **Escola da Nuvem**  
+- 💻 Back-end Júnior / QA em formação: **Python, C#, SQL (MySQL), MySQL Workbench, Git/GitHub, HTML, CSS e JavaScript**, com foco em testes de software  
+- ☁️ Cloud: **AWS, Linux e Docker**, se preparando para a certificação **AZ-900**  
+- 🌎 Inglês avançado e português fluente, com experiência atendendo clientes da **Wise** em inglês na **Foundever**  
+- 🚀 Buscando a primeira oportunidade como **Desenvolvedor Back-end Júnior**, **Analista de Testes (QA)** ou **Suporte Técnico**, presencial, híbrido ou remoto, em Curitiba e outras cidades  
+- 📚 Aprendiz contínuo, apaixonado por tecnologia e resolução de problemas  
 
 ---
 
 ## 🛠️ Tech Stack
+
+- **Linguagens:** Python, C#, JavaScript, SQL, HTML, CSS
+- **Banco de dados:** MySQL, MySQL Workbench
+- **Testes e qualidade:** Testes de software (QA)
+- **Cloud e ferramentas:** AWS, Linux, Docker, Git, GitHub
 
 <table align="center">
     <td><img width="60px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></td>
